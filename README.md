@@ -32,5 +32,6 @@ Here are some ideas to get you started:
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [Markdown配合图床上传图片到Github](http://hexo.1234211.xyz/article/239f2d00-2350-8099-b628-d32e9351be79)
+- [My First Post](https://blog.xxhx.de/posts/my-first-post/)
+- [你好，世界](https://blog.xxhx.de/posts/hello/)
 <!-- BLOG-POST-LIST:END -->
