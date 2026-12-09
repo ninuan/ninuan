@@ -59,9 +59,7 @@
 
 ### 📝 Latest Blog Posts
 
-<!-- BLOG-POST-LIST:START -->- [My First Post](https://blog.xxhx.de/posts/my-first-post/) · `2026-10-07`
-- [你好，世界](https://blog.xxhx.de/posts/hello/) · `2026-10-05`
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [My First Post](https://blog.xxhx.de/posts/my-first-post/) · `2026-10-07`- [你好，世界](https://blog.xxhx.de/posts/hello/) · `2026-10-05`<!-- BLOG-POST-LIST:END -->
 
 > 更多文章见 [blog.xxhx.de/posts](https://blog.xxhx.de/posts/) · [RSS 订阅](https://blog.xxhx.de/index.xml)
 
